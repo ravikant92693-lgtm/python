@@ -1,0 +1,42 @@
+<form method="post">
+<table border=1>
+<tr>
+<th>Hotel_code</th>
+<th><input type=text name=t1></th>
+</tr>
+<tr>
+<th>Emp_id</th>
+<th><input type=text name=t2></th>
+</tr>
+<tr>
+<th>Location</th>
+<th><input type=text name=t3></th>
+</tr>
+<tr>
+<th>Hotel_name</th>
+<th><input type=text name=t4></th>
+</tr>
+<tr>
+<th>Created_date</th>
+<th><input type=date name=t5></th>
+</tr>
+<tr>
+<th>Created_by</th>
+<th><input type=text name=t6></th>
+</tr>
+
+<tr>
+<th colspan=2><input type=submit formaction="http://127.0.0.1:5006/find_emp_id" value="find_emp_id">
+              <input type=submit formaction="http://127.0.0.1:5006/save" value=Save>
+	      <input type=submit formaction="http://127.0.0.1:5006/update" value=Update>
+	      <input type=submit formaction="http://127.0.0.1:5006/delete" value=Delete></th>
+</tr>
+<tr>
+<th colspan=2>
+<input type=submit formaction="http://127.0.0.1:5006/allsearch" value=AllSearch>
+<input type=submit formaction="http://127.0.0.1:5006/psearch" value=Psearch>
+<input type=button value=Home>
+</th>
+</tr>
+</form>
+</table>
